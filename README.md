@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing retail sales and profit performance across regions, product categories, customer segments, and time. The dashboard helps identify top-selling products, regional performance, and customer segment profitability to support data-driven retail decisions.
 
-![Dashboard Preview](dashboard_preview.png)
+<img width="1185" height="748" alt="Screenshot 2026-07-02 002527" src="https://github.com/user-attachments/assets/aa3827d8-1ee9-4722-afa6-2d4cb10d0f28" />
 
 ---
 
